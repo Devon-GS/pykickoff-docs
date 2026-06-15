@@ -24,7 +24,8 @@
 	<link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
 	<link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 	<link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
+	<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    
 	<!-- Template Main CSS File -->
 	<link href="assets/css/style.css" rel="stylesheet">
 </head>
@@ -69,6 +70,11 @@
 							class="btn btn-outline-dark px-4 py-0.5"
 							style="border-radius: 20px; font-size: 14px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px;"><i
 								class="bi bi-github me-2 text-white"></i> View on GitHub</a></li>
+				
+					<li><a href="https://pypi.org/project/pykickoff/" target="_blank"
+							class="btn btn-outline-dark px-4 py-0.5"
+							style="border-radius: 20px; font-size: 14px; text-transform: uppercase; font-weight: 600; letter-spacing: 1px;"><i
+								class="bi bi-boxes text-white"></i> View on PYPI</a></li>
 				</ul>
 			</div>
 		</div>
@@ -183,19 +189,22 @@
 							<div class="card-body p-5">
 
 								<h4 class="mb-4">1. Installation</h4>
-								<p>Clone the repository directly from GitHub to get started:</p>
+								<p>Install using pip:</p>
 								<div class="bg-dark text-white p-3 rounded mb-4">
-									<code>git clone https://github.com/Devon-GS/pykickoff.git<br>cd pykickoff</code>
+									<code>python -m pip install pykickoff</code>
 								</div>
 
 								<h4 class="mb-4">2. Usage</h4>
-								<p>Run the script to initiate your new project scaffolding:</p>
+								<p>Run package:</p>
 								<div class="bg-dark text-white p-3 rounded mb-4">
-									<code>python pykickoff.py [your_project_name]</code>
+									<code>python -m pykickoff</code>
 								</div>
 
 								<h4 class="mb-4">3. What you get</h4>
-								<p>Pykickoff will generate the following structure automatically:</p>
+								<p>
+									Answer the questions and Pykickoff will generate files and file structures.
+									Below is the file structure for the python package option:
+								</p>
 								<pre class="bg-light p-3 rounded border">
 my_project/
 ├── .gitignore
@@ -231,7 +240,7 @@ my_project/
 		<div class="container">
 			<div class="socials-media text-center">
 				<ul class="list-unstyled">
-					<li><a href="https://www.linkedin.com/in/devonschuin/" target="_blank"><i
+					<li><a href="https://www.linkedin.com/in/devonschuin" target="_blank"><i
 								class="bi bi-linkedin"></i></a></li>
 					<li><a href="https://github.com/Devon-GS" target="_blank"><i class="bi bi-github"></i></a></li>
 				</ul>
